@@ -15,3 +15,5 @@ MAIL_USERNAME = ""
 ```bash
 EMAIL_PASSWD=*****
 ```
+
+For OVH: https://www.ovh.com/manager/#/web/email_domain/
