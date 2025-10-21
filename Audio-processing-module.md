@@ -1,12 +1,13 @@
 ## AUDIO PROCESSING MODULE
 
+To use the [Acoustic ID API ](https://acoustid.org/) for audio identification, the environment variable `ACOUSTIC_ID_API_KEY` needs to be set at `.env`. Register at the website to get a valid token.
+
 ### Add to the .env file the following field:
 ```bash
-# ACOUSTIC_ID_API_KEY: https://acoustid.org/
 ACOUSTIC_ID_API_KEY=*****
 ```
 
-To use the [Acoustic ID API ](https://acoustid.org/) for audio identification, the environment variable `ACOUSTIC_ID_API_KEY` needs to be set at `.env`. It's required to execute the follwoing commands, for the installation of `pydub` (see **NOTE 4**) and `essentia-tensorflow` in order to run the audio processing service.
+It's required to execute the following commands, for the installation of `pydub` (see **NOTE 1**) and `essentia-tensorflow` in order to run the audio processing service.
 
 ### Download the following models files and place them in the suggested locations.
 
@@ -27,3 +28,7 @@ pip install -r requirements_process_audio.txt
 
 python process_audio_thread/process_audio_thread.py
 ```
+
+## NOTES:
+
+1- [Install FFMPEG](https://gist.github.com/barbietunnie/47a3de3de3274956617ce092a3bc03a1). `pydub` needs either `sudo apt install ffmpeg` (Linux) or `brew install ffmpeg` (Mac) in order to function correctly.
