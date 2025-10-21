@@ -1,5 +1,3 @@
-## AUDIO PROCESSING MODULE
-
 To use the [Acoustic ID API ](https://acoustid.org/) for audio identification, the environment variable `ACOUSTIC_ID_API_KEY` needs to be set at `.env`. Register at the website to get a valid token.
 
 ### Add to the .env file the following field:
