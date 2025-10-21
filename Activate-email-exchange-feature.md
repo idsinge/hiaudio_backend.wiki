@@ -1,4 +1,4 @@
-Exmail exchange is used for login (by receiving an verification code) or sending invitations for new collaborators.
+Email exchange is used for login (by receiving an verification code) or sending invitations for new collaborators.
 
 ### 1.- Edit config.py with the following information
 
