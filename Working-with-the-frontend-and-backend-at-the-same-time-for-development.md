@@ -29,7 +29,7 @@ npm i
 npm run dev
 ```
 
-## Keep up to date `hiaudio_demoapp` and `waveform-playlist` submodules:
+### Keep up to date `hiaudio_demoapp` and `waveform-playlist` submodules:
 
 ```bash
 git submodule update --recursive --remote --merge
