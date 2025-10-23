@@ -1,13 +1,13 @@
-### Clone the repository including git submodules
-```bash
-git clone --recurse-submodules --remote-submodules https://github.com/idsinge/hiaudio_backend.git
-
-cd hiaudio_backend
-```
-
 ### If you already have the backend repo then inside run the following command:
 ```bash
 git submodule update --init --recursive
+```
+
+### If you are running the project locally for the first time then clone the repository including git submodules
+```bash
+git clone --depth=1 --recurse-submodules --remote-submodules https://github.com/idsinge/hiaudio_backend.git
+
+cd hiaudio_backend
 ```
 
 ### Edit the following variable in the `config.py` file
