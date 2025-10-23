@@ -51,6 +51,11 @@ MYSQL_PASS="password"
 MYSQL_DB="hiaudio"
 ```
 
+### Install python `mysqlclient` library
+```bash
+pip install mysqlclient
+```
+
 ## NOTES:
 
 1- In case `pip install mysqlclient` fails for Linux, try the following commands:
