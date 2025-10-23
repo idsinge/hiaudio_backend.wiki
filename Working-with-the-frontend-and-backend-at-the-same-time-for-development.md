@@ -1,4 +1,4 @@
-### If you already have the backend repo then inside run the following command:
+### If you already have the backend repo then inside it run the following command:
 ```bash
 git submodule update --init --recursive
 ```
