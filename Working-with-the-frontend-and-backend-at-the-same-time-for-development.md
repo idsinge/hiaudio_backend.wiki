@@ -1,4 +1,4 @@
-### Clone or download the repository including git submodules
+### Clone the repository including git submodules
 ```bash
 git clone --recurse-submodules --remote-submodules https://github.com/idsinge/hiaudio_backend.git
 
