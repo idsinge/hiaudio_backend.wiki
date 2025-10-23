@@ -5,7 +5,7 @@ git clone --recurse-submodules --remote-submodules https://github.com/idsinge/hi
 cd hiaudio_backend
 ```
 
-### If you already have the backend repo then inside the backend:
+### If you already have the backend repo then inside run the following command:
 ```bash
 git submodule update --init --recursive
 ```
