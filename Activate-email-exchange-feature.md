@@ -20,7 +20,7 @@ EMAIL_PASSWD=*****
 
 1.- Turn on 2-Step Verification for your Google account.
 
-2.- Create an App Password (choose “Mail” → “Other (Custom name)” → e.g., “Flask”). You’ll get a 16-character password. 
+2.- Create an App Password (choose a custom name → e.g., “Flask”). You’ll get a 16-character password. 
 
 https://myaccount.google.com/apppasswords
 
