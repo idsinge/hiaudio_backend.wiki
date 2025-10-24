@@ -23,6 +23,8 @@ EMAIL_PASSWD=*****
 2.- Create an App Password (choose “Mail” → “Other (Custom name)” → e.g., “Flask”). You’ll get a 16-character password. 
 
 https://myaccount.google.com/apppasswords
+<img width="845" height="752" alt="Screenshot 2025-10-24 at 17 14 53" src="https://github.com/user-attachments/assets/f26e7e4e-0747-4e6c-a7cb-f8e16f3c9dec" />
+
 
 3.- Edit `config.py` with the following details:
 
