@@ -37,6 +37,9 @@ MAIL_USERNAME = youremail@gmail.com
 
 4.- Edit `.env` with the password generated in the step 2.
 
+```bash
+EMAIL_PASSWD=****************
+```
 
 
 For OVH: https://www.ovh.com/manager/#/web/email_domain/
