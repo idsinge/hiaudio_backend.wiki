@@ -16,4 +16,24 @@ MAIL_USERNAME = ""
 EMAIL_PASSWD=*****
 ```
 
+### Example using Gmail
+
+1.- Turn on 2-Step Verification for your Google account.
+
+2.- Create an App Password (choose “Mail” → “Other (Custom name)” → e.g., “Flask”). You’ll get a 16-character password. 
+
+https://myaccount.google.com/apppasswords
+
+3.- Edit `config.py` with the following details:
+
+```bash
+MAIL_SERVER = "smtp.gmail.com"
+MAIL_PORT = 587
+MAIL_USERNAME = youremail@gmail.com
+```
+
+4.- Edit `.env` with the password generated in the step 2.
+
+
+
 For OVH: https://www.ovh.com/manager/#/web/email_domain/
